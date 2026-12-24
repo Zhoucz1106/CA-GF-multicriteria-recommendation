@@ -1,0 +1,7 @@
+.venv/
+__MACOSX/
+.DS_Store
+缓存/
+结果/
+*.npy
+*.npz
